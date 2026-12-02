@@ -41,7 +41,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "vite": "npm:@voidzero-dev/vite-plus-core@^1.4.0",
-    "vite-plus": "^1.4.0",
+    "vite-plus": "^1.5.1",
     "wrangler": "^4.153.0"
   },
   "packageManager": "pnpm@10.34.9",
